@@ -1,0 +1,8 @@
+node_modules/
+playwright-apitest/node_modules/
+playwright-report/
+playwright-apitest/playwright-report/
+test-results/
+playwright-apitest/test-results/
+*.local.json
+.env
