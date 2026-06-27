@@ -1,0 +1,17 @@
+Open claude in terminal in root direcory
+type : execute the prompt @prompt_generate_api_tests.md 
+
+running playwright tests and showing report:
+
+to run report from terminal powershell command cd to playwright-apitest direcory and type following commands
+
+# Run all tests
+npx playwright test
+
+# Run a specific spec file
+npx playwright test tests/MAHeaderInfoV2.spec.js
+
+# Run with HTML reporter open after completion
+npx playwright test --reporter=html
+npx playwright show-report
+
